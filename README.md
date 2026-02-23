@@ -1,16 +1,51 @@
-## Hi there 👋
+<!-- Banner / Header -->
+<h1 align="center">👋 Hi, I'm Anushka Pandit</h1>
+<p align="center">
+  Final-Year CS + MSc Economics Student @ BITS Pilani
+</p>
 
-<!--
-**AnushkaPandit-21/AnushkaPandit-21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/AnushkaPandit-21">
+    <img src="https://komarev.com/ghpvc/?username=AnushkaPandit-21&color=blue" alt="Profile Views" />
+  </a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 About Me
+I’m a computer science student with an integrated MSc Economics degree, passionate about **Data Science**, **Machine Learning**, and **Full-Stack Development**. I love solving problems with data and building products that combine analytical depth with practical engineering.
+
+🔭 I’m currently seeking opportunities in **Data Science / Machine Learning / Software Engineering**.
+
+📫 Connect with me:  
+LinkedIn: [/anushkapandit21](https://www.linkedin.com/in/anushkapandit21/)
+Email: panditanushka604@gmail.com
+
+---
+
+## 🔧 Technologies & Tools
+
+```plaintext
+Python    •  JavaScript  •  TypeScript  •  React  •  Next.js
+scikit-learn  •  pandas  •  NumPy  •  NLP  •  SQL
+REST APIs  •  Git  •  Docker 
+````
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AnushkaPandit-21&show_icons=true&theme=radical" alt="GitHub Stats" />
+</p>
+
+---
+
+---
+
+## 🚀 Let’s Build Something Great!
+
+Thank you for visiting my GitHub! ⭐
+
+
+
